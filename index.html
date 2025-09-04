@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padel Point Kariega | Premier Padel Courts & Tournaments in Uitenhage</title>
+    <meta name="description" content="Eastern Cape's premier padel facility in Kariega. Book courts, join tournaments, and experience world-class padel with membership options and professional coaching.">
+    <meta name="keywords" content="padel kariega, padel uitenhage, padel eastern cape, padel court booking, padel tournaments, padel membership">
+    <meta property="og:title" content="Padel Point Kariega | Premier Padel Facility">
+    <meta property="og:description" content="Eastern Cape's premier padel facility with professional courts, tournaments, and coaching.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta property="og:url" content="https://padelpointkariega.co.za">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#f97316',
+                        accent: '#10b981',
+                        dark: '#1f2937'
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1651140753772-c12fdcd7077d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;
+        }
+        .membership-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        .testimonial-card {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        .booking-form input, .booking-form select, .booking-form textarea {
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        .booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Padel Point Kariega",
+      "description": "Eastern Cape's premier padel facility with professional courts, tournaments, and coaching.",
+      "url": "https://padelpointkariega.co.za",
+      "telephone": "+27-41-123-4567",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Sport Avenue",
+        "addressLocality": "Kariega",
+        "addressRegion": "Eastern Cape",
+        "postalCode": "6229",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-33.7615",
+        "longitude": "25.4017"
+      },
+      "openingHours": "Mo-Su 07:00-22:00",
+      "priceRange": "$$",
+      "sameAs": [
+        "https://www.facebook.com/padelpointkariega",
+        "https://www.instagram.com/padelpointkariega"
+      ]
+    }
+    </script>
+</head>
+<body class="font-body text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="bg-primary p-2 rounded-md">
+                        <span class="text-white text-xl font-bold">PPK</span>
+                    </div>
+                    <span class="font-heading text-xl font-bold text-white">Padel Point</span>
+                </a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="font-medium text-white hover:text-secondary transition">Home</a>
+                <a href="#about" class="font-medium text-white hover:text-secondary transition">About</a>
+                <a href="#booking" class="font-medium text-white hover:text-secondary transition">Book Court</a>
+                <a href="#membership" class="font-medium text-white hover:text-secondary transition">Membership</a>
+                <a href="#tournaments" class="font-medium text-white hover:text-secondary transition">Tournaments</a>
+                <a href="#testimonials" class="font-medium text-white hover:text-secondary transition">Testimonials</a>
+                <a href="#gallery" class="font-medium text-white hover:text-secondary transition">Gallery</a>
+                <a href="proshop.html" class="font-medium text-white hover:text-secondary transition">Pro Shop</a>
+                <a href="#contact" class="font-medium text-white hover:text-secondary transition">Contact</a>
+            </div>
+            
+            <a href="#booking" class="hidden md:block bg-secondary hover:bg-orange-600 text-white px-5 py-2 rounded-full font-bold transition-all transform hover:scale-105 shadow-md">
+                Book a Court
+            </a>
+            
+            <button class="md:hidden text-white" id="mobileMenuBtn">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white shadow-lg" id="mobileMenu">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="#home" class="font-medium text-gray-800 hover:text-primary py-2">Home</a>
+                <a href="#about" class="font-medium text-gray-800 hover:text-primary py-2">About</a>
+                <a href="#booking" class="font-medium text-gray-800 hover:text-primary py-2">Book Court</a>
+                <a href="#membership" class="font-medium text-gray-800 hover:text-primary py-2">Membership</a>
+                <a href="#tournaments" class="font-medium text-gray-800 hover:text-primary py-2">Tournaments</a>
+                <a href="#testimonials" class="font-medium text-gray-800 hover:text-primary py-2">Testimonials</a>
+                <a href="#gallery" class="font-medium text-gray-800 hover:text-primary py-2">Gallery</a>
+                <a href="proshop.html" class="font-medium text-gray-800 hover:text-primary py-2">Pro Shop</a>
+                <a href="#contact" class="font-medium text-gray-800 hover:text-primary py-2">Contact</a>
+                <a href="#booking" class="bg-primary hover:bg-blue-700 text-white px-5 py-2 rounded-full font-bold text-center">
+                    Book a Court
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20 pb-32" id="home">
+        <div class="container mx-auto px-4 text-center text-white">
+            <h1 class="font-heading font-bold text-4xl md:text-6xl mb-6" data-aos="fade-up">Padel Point <span class="text-secondary">Kariega</span></h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10" data-aos="fade-up" data-aos-delay="100">Eastern Cape's Premier Padel Destination</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4" data-aos="fade-up" data-aos-delay="200">
+                <a href="#booking" class="bg-secondary hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg">
+                    Book a Court
+                </a>
+                <a href="#tournaments" class="bg-transparent border-2 border-white hover:bg-white hover:text-gray-900 text-white px-8 py-4 rounded-full font-bold text-lg transition-all">
+                    Join a Tournament
+                </a>
+                <a href="#membership" class="bg-primary hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg">
+                    Membership Options
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white" id="about">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">About Padel Point Kariega</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Uitenhage's premier padel destination with world-class facilities</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8MzN8SVdDaDl3NUdFSUl8fGVufDB8fHx8fA%3D%3D" alt="Padel Point Kariega facility with modern courts" class="w-full h-96 object-cover rounded-xl">
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="font-heading font-bold text-2xl mb-6">Welcome to Eastern Cape's Padel Hub</h3>
+                    <div class="prose prose-lg">
+                        <p>Padel Point Kariega brings world-class padel facilities to the heart of Uitenhage. Our state-of-the-art courts, professional coaching, and vibrant community make us the premier destination for padel enthusiasts in the Eastern Cape.</p>
+                        <p>Whether you're a seasoned player or completely new to the sport, our welcoming environment and professional facilities provide the perfect setting to enjoy this exciting game.</p>
+                        <p>We offer four championship courts, professional coaching programs, regular tournaments, and social events that cater to players of all skill levels.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="flex items-center">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="check-circle" class="text-white w-6 h-6"></i>
+                            </div>
+                            <span class="font-semibold">4 Championship Courts</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="check-circle" class="text-white w-6 h-6"></i>
+                            </div>
+                            <span class="font-semibold">Professional Coaching</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="check-circle" class="text-white w-6 h-6"></i>
+                            </div>
+                            <span class="font-semibold">Tournaments & Events</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="check-circle" class="text-white w-6 h-6"></i>
+                            </div>
+                            <span class="font-semibold">Social Community</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="py-20 bg-gray-50" id="booking">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Book Your Court</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Reserve your court online for a seamless playing experience</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-xl shadow-lg booking-form">
+                        <h3 class="font-heading font-bold text-2xl mb-6">Court Reservation</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Full Name</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Email Address</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" required>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div>
+                                    <label class="block text-gray-700 mb-2">Booking Date</label>
+                                    <input type="date" required>
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 mb-2">Time Slot</label>
+                                    <select required>
+                                        <option value="">Select time</option>
+                                        <option>07:00 - 08:30</option>
+                                        <option>08:30 - 10:00</option>
+                                        <option>10:00 - 11:30</option>
+                                        <option>11:30 - 13:00</option>
+                                        <option>13:00 - 14:30</option>
+                                        <option>14:30 - 16:00</option>
+                                        <option>16:00 - 17:30</option>
+                                        <option>17:30 - 19:00</option>
+                                        <option>19:00 - 20:30</option>
+                                        <option>20:30 - 22:00</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 mb-2">Additional Notes</label>
+                                <textarea rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-blue-700 text-white py-3 px-6 rounded-full font-bold text-lg transition-all">
+                                Confirm Booking
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="font-heading font-bold text-2xl mb-6">Booking Information</h3>
+                    <div class="prose prose-lg mb-8">
+                        <p>Booking your court at Padel Point Kariega is quick and easy. Our online reservation system allows you to secure your preferred time slot in advance.</p>
+                        <p>We recommend booking at least 24 hours in advance, especially for weekend slots which tend to fill up quickly.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg mb-6">
+                        <h4 class="font-heading font-bold text-xl mb-4">Pricing</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span>Weekday (Mon-Thu)</span>
+                                <span class="font-semibold">R150/hour</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Weekend (Fri-Sun)</span>
+                                <span class="font-semibold">R200/hour</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Members Discount</span>
+                                <span class="font-semibold text-accent">20% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-accent text-white p-6 rounded-xl shadow-lg">
+                        <h4 class="font-heading font-bold text-xl mb-4">Need Help Booking?</h4>
+                        <p class="mb-4">Our team is ready to assist you with your reservation.</p>
+                        <a href="https://wa.me/27821234567" class="inline-flex items-center bg-white text-gray-900 px-5 py-3 rounded-full font-bold">
+                            <i data-feather="message-circle" class="mr-2 w-5 h-5"></i>
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section class="py-20 bg-white" id="membership">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Membership Options</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Choose the perfect membership plan for your padel journey</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white border border-gray-200 rounded-xl p-8 membership-card transition-all duration-300" data-aos="fade-up">
+                    <div class="text-center mb-6">
+                        <h3 class="font-heading font-bold text-2xl">Social Player</h3>
+                        <div class="my-6">
+                            <span class="text-4xl font-bold">R299</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>5 hours court time monthly</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>10% discount on additional hours</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Free social events participation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="x" class="text-red-500 mr-3 w-5 h-5"></i>
+                            <span class="text-gray-400">Tournament entry</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="x" class="text-red-500 mr-3 w-5 h-5"></i>
+                            <span class="text-gray-400">Coaching sessions</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-gray-100 hover:bg-gray-200 text-gray-800 text-center py-3 px-6 rounded-full font-bold transition-all">
+                        Get Started
+                    </a>
+                </div>
+                
+                <div class="bg-white border-2 border-primary rounded-xl p-8 membership-card transition-all duration-300 relative" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 right-0 bg-primary text-white px-4 py-1 rounded-bl-xl rounded-tr-xl font-bold">
+                        Popular
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="font-heading font-bold text-2xl">Regular Player</h3>
+                        <div class="my-6">
+                            <span class="text-4xl font-bold">R599</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>12 hours court time monthly</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>15% discount on additional hours</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Free social events participation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Discounted tournament entry</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>2 coaching sessions monthly</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-primary hover:bg-blue-700 text-white text-center py-3 px-6 rounded-full font-bold transition-all">
+                        Get Started
+                    </a>
+                </div>
+                
+                <div class="bg-white border border-gray-200 rounded-xl p-8 membership-card transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center mb-6">
+                        <h3 class="font-heading font-bold text-2xl">Competitive Player</h3>
+                        <div class="my-6">
+                            <span class="text-4xl font-bold">R999</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Unlimited court time</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>20% discount on guest passes</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Free social events participation</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>Free tournament entry</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-green-500 mr-3 w-5 h-5"></i>
+                            <span>4 coaching sessions monthly</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-gray-100 hover:bg-gray-200 text-gray-800 text-center py-3 px-6 rounded-full font-bold transition-all">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tournaments Section -->
+    <section class="py-20 bg-gray-50" id="tournaments">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Tournaments & Events</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Compete, socialize, and improve your game with our scheduled events</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="font-heading font-bold text-2xl mb-6">Upcoming Tournaments</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="border-l-4 border-primary pl-4 py-2">
+                                <h4 class="font-heading font-bold text-lg">Kariega Open Championship</h4>
+                                <p class="text-gray-600 mb-2">December 15-17, 2023 • 09:00 - 18:00</p>
+                                <p class="text-sm">Open to all players. Categories: Men's Doubles, Women's Doubles, Mixed Doubles</p>
+                                <a href="#contact" class="inline-block mt-2 text-primary font-semibold">Register Now →</a>
+                            </div>
+                            
+                            <div class="border-l-4 border-secondary pl-4 py-2">
+                                <h4 class="font-heading font-bold text-lg">Summer Social League</h4>
+                                <p class="text-gray-600 mb-2">January 10 - February 14, 2024 • Every Tuesday 18:00</p>
+                                <p class="text-sm">6-week social league for intermediate players. Fun format with weekly matches.</p>
+                                <a href="#contact" class="inline-block mt-2 text-primary font-semibold">Register Now →</a>
+                            </div>
+                            
+                            <div class="border-l-4 border-accent pl-4 py-2">
+                                <h4 class="font-heading font-bold text-lg">Junior Development Tournament</h4>
+                                <p class="text-gray-600 mb-2">December 9, 2023 • 10:00 - 14:00</p>
+                                <p class="text-sm">For players under 18. Focus on development and friendly competition.</p>
+                                <a href="#contact" class="inline-block mt-2 text-primary font-semibold">Register Now →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="font-heading font-bold text-2xl mb-6">Regular Events</h3>
+                    <div class="prose prose-lg mb-8">
+                        <p>At Padel Point Kariega, we believe in creating a vibrant padel community through regular events and social gatherings.</p>
+                        <p>Our calendar includes weekly social play nights, beginner clinics, competitive tournaments, and special events throughout the year.</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <h4 class="font-heading font-bold text-xl mb-4">Weekly Schedule</h4>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center border-b pb-3">
+                                <span class="font-semibold">Monday</span>
+                                <span>Ladies Morning (09:00-11:00)</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b pb-3">
+                                <span class="font-semibold">Tuesday</span>
+                                <span>Social League (18:00-20:00)</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b pb-3">
+                                <span class="font-semibold">Wednesday</span>
+                                <span>Beginner Clinic (17:00-18:30)</span>
+                            </div>
+                            <div class="flex justify-between items-center border-b pb-3">
+                                <span class="font-semibold">Thursday</span>
+                                <span>Competitive Night (18:00-21:00)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-semibold">Friday</span>
+                                <span>Social Mixer (17:00-20:00)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white" id="testimonials">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">What Our Players Say</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Hear from the padel community at Padel Point Kariega</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl testimonial-card" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gray-200 rounded-full w-12 h-12 mr-4" alt="Player portrait"></div>
+                        <div>
+                            <h4 class="font-heading font-bold">Sarah Johnson</h4>
+                            <p class="text-gray-600 text-sm">Regular Member</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4 flex">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700">"The facilities at Padel Point are exceptional. The courts are well-maintained, and the coaching has really improved my game. The community here is so welcoming!"</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gray-200 rounded-full w-12 h-12 mr-4" alt="Player portrait"></div>
+                        <div>
+                            <h4 class="font-heading font-bold">Michael Botha</h4>
+                            <p class="text-gray-600 text-sm">Tournament Player</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4 flex">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700">"I've played in tournaments across the country, and Padel Point Kariega stands out. The organization, court quality, and atmosphere are top-notch. Highly recommended!"</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gray-200 rounded-full w-12 h-12 mr-4" alt="Player portrait"></div>
+                        <div>
+                            <h4 class="font-heading font-bold">Thando Mbeki</h4>
+                            <p class="text-gray-600 text-sm">Beginner Player</p>
+                        </div>
+                    </div>
+                    <div class="text-yellow-400 mb-4 flex">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700">"As a complete beginner, I was nervous to try padel. The coaches at Padel Point made me feel comfortable and helped me learn quickly. Now I'm hooked!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-gray-50" id="gallery">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Our Gallery</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Experience the vibrant atmosphere at Padel Point Kariega</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1737476986120-75a906aaee47?auto=format&fit=crop&w=600&q=80" alt="Padel players in action at Padel Point Kariega" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1646649851800-48dba35edc76?auto=format&fit=crop&w=600&q=80" alt="Professional padel match in Kariega" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1646649853517-e2f75cde1908?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0" alt="Padel rackets and equipment on court" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1612534847738-b3af9bc31f0c?auto=format&fit=crop&w=600&q=80" alt="Padel player serving in Kariega" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=600&q=80" alt="Padel action shot at Padel Point Kariega" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1574379989050-bfd9cd1a8a543?auto=format&fit=crop&w=600&q=80" alt="Tennis rackets and balls on padel court" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1573294184805-e3044b161ace?auto=format&fit=crop&w=600&q=80" alt="Padel court close-up with equipment" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="700">
+                    <img src="https://images.unsplash.com/photo-1596559562942-fef1cd1a0171?auto=format&fit=crop&w=600&q=80" alt="Padel player at net position in Kariega" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="800">
+                    <img src="https://images.unsplash.com/photo-1601646778735-3eaaa2a8d962?auto=format&fit=crop&w=600&q=80" alt="Padel match action" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="900">
+                    <img src="https://images.unsplash.com/photo-1526888935184-a82d2a4b7e67?auto=format&fit=crop&w=600&q=80" alt="Padel equipment display" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="1000">
+                    <img src="https://images.unsplash.com/photo-1526889957633-506d963b0bbe?auto=format&fit=crop&w=600&q=80" alt="Padel stadium view" class="w-full h-48 object-cover">
+                </div>
+                <div class="gallery-item rounded-xl overflow-hidden" data-aos="zoom-in" data-aos-delay="1100">
+                    <img src="https://images.unsplash.com/photo-1657704358775-ed705c7388d2?auto=format&fit=crop&w=600&q=80" alt="Padel court aerial view" class="w-full h-48 object-cover">
+                </div>
+            </div>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-white" id="contact">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Contact Us</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Get in touch with the Padel Point Kariega team</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <div class="bg-white p-8 rounded-xl shadow-lg booking-form">
+                        <h3 class="font-heading font-bold text-2xl mb-6">Send us a Message</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Full Name</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Email Address</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel">
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Subject</label>
+                                <select required>
+                                    <option value="">Select subject</option>
+                                    <option>General Inquiry</option>
+                                    <option>Booking Question</option>
+                                    <option>Membership Information</option>
+                                    <option>Tournament Registration</option>
+                                    <option>Coaching Inquiry</option>
+                                    <option>Event Partnership</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 mb-2">Message</label>
+                                <textarea rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-blue-700 text-white py-3 px-6 rounded-full font-bold text-lg transition-all">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="font-heading font-bold text-2xl mb-6">Visit Padel Point Kariega</h3>
+                    <div class="prose prose-lg mb-8">
+                        <p>We're located in the heart of Kariega (Uitenhage), easily accessible with ample parking. Our friendly staff is ready to welcome you and help with any questions.</p>
+                    </div>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="map-pin" class="text-white w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg">Address</h4>
+                                <p class="text-gray-700">123 Sport Avenue<br>Kariega, Uitenhage<br>Eastern Cape, 6229</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="clock" class="text-white w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg">Opening Hours</h4>
+                                <p class="text-gray-700">Monday - Sunday: 7:00 AM - 10:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary rounded-full p-3 mr-4">
+                                <i data-feather="phone" class="text-white w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-lg">Contact</h4>
+                                <p class="text-gray-700">Phone: +27 (041) 123 4567<br>Email: info@padelpointkariega.co.za</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-100 p-6 rounded-xl mb-8">
+                        <h4 class="font-heading font-bold text-xl mb-4">Quick Contact</h4>
+                        <a href="https://wa.me/27821234567" class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-full font-bold mb-3">
+                            <i data-feather="message-circle" class="mr-2 w-5 h-5"></i>
+                            WhatsApp Us
+                        </a>
+                    </div>
+                    
+                    <div class="bg-gray-800 rounded-xl overflow-hidden h-64" id="map">
+                        <!-- Google Map will be embedded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#" class="flex items-center space-x-2 mb-6">
+                        <div class="bg-primary p-2 rounded-md">
+                            <span class="text-white text-xl font-bold">PPK</span>
+                        </div>
+                        <span class="font-heading text-xl font-bold">Padel Point</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Eastern Cape's premier padel destination with world-class facilities and a vibrant community.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#booking" class="text-gray-400 hover:text-white transition">Book a Court</a></li>
+                        <li><a href="#membership" class="text-gray-400 hover:text-white transition">Membership</a></li>
+                        <li><a href="#tournaments" class="text-gray-400 hover:text-white transition">Tournaments</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html#booking" class="text-gray-400 hover:text-white transition">Court Hire</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Coaching</a></li>
+                        <li><a href="index.html#tournaments" class="text-gray-400 hover:text-white transition">Tournaments</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Events</a></li>
+                        <li><a href="proshop.html" class="text-gray-400 hover:text-white transition">Pro Shop</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Contact Info</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">123 Sport Avenue, Kariega, 6229</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="phone" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">+27 (041) 123 4567</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="mail" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">info@padelpointkariega.co.za</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Padel Point Kariega. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Initialize feather icons
+        feather.replace();
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('bg-transparent');
+                navbar.classList.add('bg-white');
+                // Change text color in navbar
+                const navLinks = document.querySelectorAll('nav a');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-gray-800');
+                });
+                const logoText = document.querySelector('.font-heading.text-white');
+                if (logoText) {
+                    logoText.classList.remove('text-white');
+                    logoText.classList.add('text-gray-800');
+                }
+            } else {
+                navbar.classList.remove('nav-scrolled');
+                navbar.classList.add('bg-transparent');
+                navbar.classList.remove('bg-white');
+                // Revert text color in navbar
+                const navLinks = document.querySelectorAll('nav a');
+                navLinks.forEach(link => {
+                    link.classList.add('text-white');
+                    link.classList.remove('text-gray-800');
+                });
+                const logoText = document.querySelector('.font-heading.text-gray-800');
+                if (logoText) {
+                    logoText.classList.add('text-white');
+                    logoText.classList.remove('text-gray-800');
+                }
+            }
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+        
+        // Initialize Google Maps
+        function initMap() {
+            // This would be replaced with actual Google Maps API code
+            const mapElement = document.getElementById('map');
+            mapElement.innerHTML = '<div class="w-full h-full flex items-center justify-center bg-gray-200"><p class="text-gray-600">Google Maps will be embedded here</p></div>';
+        }
+        
+        // Load map when in viewport
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                initMap();
+                observer.disconnect();
+            }
+        }, { threshold: 0.1 });
+        
+        observer.observe(document.getElementById('map'));
+    </script>
+</body>
+</html>
