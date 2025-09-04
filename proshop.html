@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Shop - Padel Point Kariega | Padel Tennis Equipment & Accessories</title>
+    <meta name="description" content="Complete padel tennis pro shop at Padel Point Kariega. Rackets, balls, shoes, bags, apparel and accessories from top brands. Shop online or visit our store in Kariega.">
+    <meta name="keywords" content="padel racket, padel balls, padel shoes, padel bag, padel grip, padel accessories, padel equipment kariega">
+    <meta property="og:title" content="Pro Shop - Padel Point Kariega">
+    <meta property="og:description" content="Complete range of padel tennis equipment and accessories.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta property="og:url" content="https://padelpointkariega.co.za/proshop.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#f97316',
+                        accent: '#10b981',
+                        dark: '#1f2937'
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=1920&h=1080&q=80') center/cover no-repeat;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .nav-scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        .category-filter.active {
+            background: #2563eb;
+            color: white;
+        }
+    </style>
+</head>
+<body class="font-body text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="bg-primary p-2 rounded-md">
+                        <span class="text-white text-xl font-bold">PPK</span>
+                    </div>
+                    <span class="font-heading text-xl font-bold text-white">Padel Point</span>
+                </a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="font-medium text-white hover:text-secondary transition">Home</a>
+                <a href="index.html#about" class="font-medium text-white hover:text-secondary transition">About</a>
+                <a href="index.html#booking" class="font-medium text-white hover:text-secondary transition">Book Court</a>
+                <a href="index.html#membership" class="font-medium text-white hover:text-secondary transition">Membership</a>
+                <a href="index.html#tournaments" class="font-medium text-white hover:text-secondary transition">Tournaments</a>
+                <a href="proshop.html" class="font-medium text-secondary font-bold transition">Pro Shop</a>
+                <a href="index.html#contact" class="font-medium text-white hover:text-secondary transition">Contact</a>
+            </div>
+            
+            <a href="index.html#booking" class="hidden md:block bg-secondary hover:bg-orange-600 text-white px-5 py-2 rounded-full font-bold transition-all transform hover:scale-105 shadow-md">
+                Book a Court
+            </a>
+            
+            <button class="md:hidden text-white" id="mobileMenuBtn">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white shadow-lg" id="mobileMenu">
+            <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+                <a href="index.html" class="font-medium text-gray-800 hover:text-primary py-2">Home</a>
+                <a href="index.html#about" class="font-medium text-gray-800 hover:text-primary py-2">About</a>
+                <a href="index.html#booking" class="font-medium text-gray-800 hover:text-primary py-2">Book Court</a>
+                <a href="index.html#membership" class="font-medium text-gray-800 hover:text-primary py-2">Membership</a>
+                <a href="index.html#tournaments" class="font-medium text-gray-800 hover:text-primary py-2">Tournaments</a>
+                <a href="proshop.html" class="font-medium text-primary font-bold py-2">Pro Shop</a>
+                <a href="index.html#contact" class="font-medium text-gray-800 hover:text-primary py-2">Contact</a>
+                <a href="index.html#booking" class="bg-primary hover:bg-blue-700 text-white px-5 py-2 rounded-full font-bold text-center">
+                    Book a Court
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20 pb-32" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1601646778735-3eaaa2a8d962?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;">
+        <div class="container mx-auto px-4 text-center text-white">
+            <h1 class="font-heading font-bold text-4xl md:text-6xl mb-6" data-aos="fade-up">Pro Shop</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10" data-aos="fade-up" data-aos-delay="100">Everything you need for padel tennis - from rackets to shoes and accessories</p>
+            <a href="#products" class="bg-secondary hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg">
+                Browse Products
+            </a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Shop by Category</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Find exactly what you need from our comprehensive selection</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4" id="categoryFilters">
+                <button class="category-filter active px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="all">All</button>
+                <button class="category-filter px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="rackets">Rackets</button>
+                <button class="category-filter px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="balls">Balls</button>
+                <button class="category-filter px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="shoes">Shoes</button>
+                <button class="category-filter px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="bags">Bags</button>
+                <button class="category-filter px-4 py-2 rounded-full border border-gray-300 hover:border-primary transition" data-category="accessories">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-20 bg-gray-50" id="products">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Rackets -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="rackets" data-aos="fade-up">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1526889957633-506d963b0bbe?auto=format&fit=crop&w=600&q=80" alt="Professional Padel Racket" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-bold">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Head Padel Pro</h3>
+                        <p class="text-gray-600 mb-4">Professional-grade carbon fiber racket with excellent control and power balance.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R2,499</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="rackets" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=600&q=80" alt="Babolat Padel Racket" class="w-full h-64 object-cover">
+                        <span class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-bold">New</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Babolat Counter Viper</h3>
+                        <p class="text-gray-600 mb-4">Diamond-shaped racket ideal for advanced players seeking maximum power.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R3,299</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="rackets" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1574379989050-bfd9cd1a8a543?auto=format&fit=crop&w=600&q=80" alt="Wilson Padel Racket" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Wilson Blade Team</h3>
+                        <p class="text-gray-600 mb-4">Perfect for intermediate players with fiberglass construction for enhanced control.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R1,899</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="rackets" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=600&q=80" alt="Nox Padel Racket" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Nox AT10 Genius</h3>
+                        <p class="text-gray-600 mb-4">Agustin Tapia signature model with HR3 EVA core for superior comfort.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R2,799</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Balls -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="balls" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1526889957633-506d963b0bbe?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0" alt="Head Padel Pro S Balls" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Head Padel Pro S</h3>
+                        <p class="text-gray-600 mb-4">Official tournament balls - 3 ball can. High durability and consistent bounce.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R199</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="balls" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1657704358775-ed705c7388d2?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0" alt="Babolat X3 Balls" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Babolat X3</h3>
+                        <p class="text-gray-600 mb-4">Premium pressurized balls with excellent feel and control. 3 ball can.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R219</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shoes -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="shoes" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Asics Solution Speed FF Padel Shoes" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Asics Solution Speed FF</h3>
+                        <p class="text-gray-600 mb-4">Lightweight padel shoes with excellent grip and stability for quick movements.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R1,699</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="shoes" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Adidas Adizero Ubersonic 4 Padel Shoes" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Adidas Adizero Ubersonic 4</h3>
+                        <p class="text-gray-600 mb-4">Professional-grade lightweight shoes with Adiwear outsole for durability.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R2,299</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bags -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1715884994869-7c4971f7591cimage?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&crop=faces&fit=crop&h=600" alt="Babolat Pure Drive Padel Bag" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Babolat Pure Drive Bag</h3>
+                        <p class="text-gray-600 mb-4">Large capacity bag with thermal compartment. Holds 3-4 rackets plus gear.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R899</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1646649853703-7645147474ba?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&crop=entropy&cs=tinysrgb&w=600" alt="Head Tour Team Backpack" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Head Tour Team Backpack</h3>
+                        <p class="text-gray-600 mb-4">Compact backpack for 1-2 rackets with shoe compartment and laptop sleeve.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R699</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1646649853517-e2f75cde1908?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&crop=entropy&cs=tinysrgb&w=600" alt="Wilson Pro Staff Padel Duffel" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Wilson Pro Staff Duffel</h3>
+                        <p class="text-gray-600 mb-4">Spacious duffel bag with ventilated shoe compartment. Fits 2-3 rackets plus gear.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R1,149</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1526888935184-a82d2a4b7e67?auto=format&fit=crop&w=600&q=80" alt="Nike Court Advantage Bag" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Nike Court Advantage</h3>
+                        <p class="text-gray-600 mb-4">Premium tennis bag with thermal lining. Multiple pockets for organization.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R1,299</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1596559058872-595ea5281b7b?auto=format&fit=crop&w=600&q=80" alt="Adidas Barricade Bag" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Adidas Barricade Bag</h3>
+                        <p class="text-gray-600 mb-4">Durable bag with reinforced base. Features water-resistant material and large capacity.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R749</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="bags" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Yonex Padel Sling Bag" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Yonex Sling Bag</h3>
+                        <p class="text-gray-600 mb-4">Minimalist sling bag for 1 racket. Perfect for quick practice sessions.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R549</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Padel Grips Set" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Overgrips Set (3-pack)</h3>
+                        <p class="text-gray-600 mb-4">High-quality overgrips for enhanced racket handling and sweat absorption.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R149</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1737476986120-75a906aaee47?auto=format&fit=crop&w=600&q=80" alt="Padel Wristbands" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Wristbands (Pair)</h3>
+                        <p class="text-gray-600 mb-4">Comfortable cotton wristbands to absorb sweat and prevent injuries.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R99</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1596559562942-fef1cd1a0171?auto=format&fit=crop&w=600&q=80" alt="Padel Cap" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Padel Cap</h3>
+                        <p class="text-gray-600 mb-4">Lightweight breathable cap with moisture-wicking fabric and adjustable fit.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R249</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1574379989050-bfd9cd1a8a543?auto=format&fit=crop&w=600&q=80" alt="Vibration Dampeners" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Vibration Dampeners (3-pack)</h3>
+                        <p class="text-gray-600 mb-4">Reduce vibration and improve feel with these professional dampeners.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R79</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1601646778735-3eaaa2a8d962?auto=format&fit=crop&w=600&q=80" alt="Sunglasses" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Performance Sunglasses</h3>
+                        <p class="text-gray-600 mb-4">UV protection sunglasses with anti-fog coating. Perfect for outdoor matches.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R599</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1573294184805-e3044b161ace?auto=format&fit=crop&w=600&q=80" alt="Padel Socks" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Performance Socks (3-pack)</h3>
+                        <p class="text-gray-600 mb-4">Cushioned socks with arch support. Moisture-wicking fabric keeps feet dry.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R179</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1526889957633-506d963b0bbe?auto=format&fit=crop&w=600&q=80" alt="Towel" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Microfiber Towel</h3>
+                        <p class="text-gray-600 mb-4">Quick-dry microfiber towel perfect for wiping sweat during intense matches.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R129</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-category="accessories" data-aos="fade-up" data-aos-delay="700">
+                    <img src="https://images.unsplash.com/photo-1601646778735-3eaaa2a8d962?auto=format&fit=crop&w=600&q=80" alt="Bandanas" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Bandanas (2-pack)</h3>
+                        <p class="text-gray-600 mb-4">Versatile bandanas for sun protection and sweat absorption. Multiple colors available.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R119</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Apparel Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl mb-4" data-aos="fade-up">Padel Apparel</h2>
+                <p class="text-lg max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Performance clothing designed for the court</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Men's Padel T-Shirt" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Men's Performance T-Shirt</h3>
+                        <p class="text-gray-600 mb-4">Moisture-wicking fabric with anti-odor technology. Available in multiple colors.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R399</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Women's Padel Skirt" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Women's Performance Skirt</h3>
+                        <p class="text-gray-600 mb-4">Lightweight skirt with built-in shorts. Elastic waistband for comfort.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R449</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d88cbff3?auto=format&fit=crop&w=600&q=80" alt="Padel Shorts" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl mb-2">Unisex Padel Shorts</h3>
+                        <p class="text-gray-600 mb-4">Comfortable shorts with side pockets. Quick-dry fabric ideal for intense matches.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">R349</span>
+                            <button class="bg-primary hover:bg-blue-700 text-white px-4 py-2 rounded-full font-bold transition-all">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Store Info -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h2 class="font-heading font-bold text-3xl mb-6">Visit Our Pro Shop</h2>
+                    <p class="text-lg mb-6">Browse our complete selection in-store at Padel Point Kariega. Our knowledgeable staff can help you choose the right equipment for your game.</p>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <h3 class="font-heading font-bold text-xl mb-4">Store Hours</h3>
+                        <p class="mb-2"><strong>Monday - Friday:</strong> 9:00 AM - 9:00 PM</p>
+                        <p class="mb-2"><strong>Saturday - Sunday:</strong> 8:00 AM - 10:00 PM</p>
+                        <p class="text-gray-600 mt-4">Located at Padel Point Kariega - same hours as the courts</p>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h2 class="font-heading font-bold text-3xl mb-6">Need Help Choosing?</h2>
+                    <p class="text-lg mb-6">Our staff can provide personalized recommendations based on your skill level and playing style.</p>
+                    
+                    <div class="flex flex-col space-y-4">
+                        <a href="https://wa.me/27821234567" class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-full font-bold">
+                            <i data-feather="message-circle" class="mr-2 w-5 h-5"></i>
+                            WhatsApp for Advice
+                        </a>
+                        <a href="tel:+27821234567" class="inline-flex items-center bg-primary hover:bg-blue-700 text-white px-5 py-3 rounded-full font-bold">
+                            <i data-feather="phone" class="mr-2 w-5 h-5"></i>
+                            Call Store: 082 123 4567
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="index.html" class="flex items-center space-x-2 mb-6">
+                        <div class="bg-primary p-2 rounded-md">
+                            <span class="text-white text-xl font-bold">PPK</span>
+                        </div>
+                        <span class="font-heading text-xl font-bold">Padel Point</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Eastern Cape's premier padel destination with world-class facilities and a vibrant community.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="index.html#about" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="index.html#booking" class="text-gray-400 hover:text-white transition">Book a Court</a></li>
+                        <li><a href="index.html#membership" class="text-gray-400 hover:text-white transition">Membership</a></li>
+                        <li><a href="proshop.html" class="text-gray-400 hover:text-white transition">Pro Shop</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Pro Shop</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Rackets</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Balls & Equipment</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Shoes</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Apparel</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Contact Info</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">123 Sport Avenue, Kariega, 6229</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="phone" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">+27 (041) 123 4567</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="mail" class="text-gray-400 mr-3 w-5 h-5 mt-1"></i>
+                            <span class="text-gray-400">info@padelpointkariega.co.za</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Padel Point Kariega. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        // Initialize feather icons
+        feather.replace();
+        
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('bg-transparent');
+                navbar.classList.add('bg-white');
+                const navLinks = document.querySelectorAll('nav a');
+                navLinks.forEach(link => {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-gray-800');
+                });
+            } else {
+                navbar.classList.remove('nav-scrolled');
+                navbar.classList.add('bg-transparent');
+                navbar.classList.remove('bg-white');
+                const navLinks = document.querySelectorAll('nav a');
+                navLinks.forEach(link => {
+                    link.classList.add('text-white');
+                    link.classList.remove('text-gray-800');
+                });
+            }
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Category filtering
+        const categoryButtons = document.querySelectorAll('.category-filter');
+        const products = document.querySelectorAll('.product-card');
+        
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const category = button.dataset.category;
+                
+                // Update active button
+                categoryButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filter products
+                products.forEach(product => {
+                    if (category === 'all' || product.dataset.category === category) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
